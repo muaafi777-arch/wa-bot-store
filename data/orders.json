@@ -1,0 +1,17 @@
+{
+  "lastDate": "2026-12-19",
+  "dailyCounter": 1,
+  "orders": [
+    {
+      "code": "TRX-261219-001",
+      "buyerJid": "115900481024135@lid",
+      "chatJid": "120363414179845078@g.us",
+      "product": "canva",
+      "amount": 400,
+      "status": "PROSES",
+      "receiptMsgId": "3EB04B5D85718684AC48D4",
+      "createdAt": "2026-12-19T12:02:03.590Z",
+      "completedAt": null
+    }
+  ]
+}
