@@ -1,4 +1,4 @@
-# WhatsApp Bot ARTHETIC STORE
+# WhatsApp Bot WA STORE
 
 Bot WhatsApp berbasis Node.js + [Baileys](https://github.com/WhiskeySockets/Baileys) untuk katalog dan penjualan akun premium (Netflix, Spotify, Canva, dll.). Pembeli bisa melihat katalog, cek harga, dan meminta link pembayaran. Admin mengelola katalog, link pembayaran, serta struk transaksi langsung dari chat WhatsApp.
 
@@ -27,7 +27,7 @@ Saat pertama kali dijalankan, bot otomatis membuat folder `data/` beserta `confi
 
 | Variabel | Keterangan |
 |---|---|
-| `STORE_NAME` | Nama toko di header menu & struk. Default `ARTHETIC STORE`. |
+| `STORE_NAME` | Nama toko di header menu & struk. Default `WA STORE`. |
 | `ADMIN_NUMBERS` | Nomor admin, format internasional tanpa `+`/spasi, pisahkan koma. Contoh `6281234567890,6289876543210`. |
 | `ALLOW_SELF_ADMIN` | `true` = perintah admin juga bisa dikirim dari nomor bot sendiri. |
 | `ALLOW_PRIVATE` | `true` = bot membalas user di chat pribadi. `false` = DM hanya untuk perintah admin. |

@@ -4,7 +4,7 @@ import { helpMessage, menuMessage, productMessage, paymentMessage } from '../uti
 
 export async function getStoreName() {
   const config = await store.read('config');
-  return env.storeName || config.storeName || 'ARTHETIC STORE';
+  return env.storeName || config.storeName || 'WA STORE';
 }
 
 /**

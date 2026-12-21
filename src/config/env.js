@@ -46,7 +46,7 @@ if (usePairingCode && !phoneNumber) {
 }
 
 export const env = Object.freeze({
-  storeName: (process.env.STORE_NAME || '').trim() || 'ARTHETIC STORE',
+  storeName: (process.env.STORE_NAME || '').trim() || 'WA STORE',
   adminNumbers,
   allowSelfAdmin: parseBool(process.env.ALLOW_SELF_ADMIN, true),
   allowPrivate: parseBool(process.env.ALLOW_PRIVATE, true),
